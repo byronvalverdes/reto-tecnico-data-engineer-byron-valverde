@@ -1,0 +1,51 @@
+codigo_pais,ranking,nombre,numero_goles,numero_partidos_jugados,nombre_pais,num_ranking_pais,mejor_jugador,goles_partidos,num_ranking_pais_gol_part,mejor_jugador_gol_part
+1,18,Miroslav Klose,71,137,ALEMANIA,1,Mejor Jugador,0.5182481751824818,1,Mejor Jugador
+10,38,Cha Bum-Kun,58,135,COREA DEL SUR,1,Mejor Jugador,0.42962962962962964,1,Mejor Jugador
+11,29,Didier Drogba,65,105,COSTA DE MARFIL,1,Mejor Jugador,0.6190476190476191,1,Mejor Jugador
+12,27,Hossam Hassan,68,176,EGIPTO,1,Mejor Jugador,0.38636363636363635,1,Mejor Jugador
+13,7,Ali Mabkhout,79,104,EMIRATOS ARABES UNIDOS,1,Mejor Jugador,0.7596153846153846,1,Mejor Jugador
+14,37,David Villa,59,98,ESPAÑA,1,Mejor Jugador,0.6020408163265306,1,Mejor Jugador
+15,41,Clint Dempsey,57,141,ESTADOS UNIDOS,1,Mejor Jugador,0.40425531914893614,1,Mejor Jugador
+15,43,Landon Donovan,57,157,ESTADOS UNIDOS,2,"",0.3630573248407643,2,""
+16,34,Abdul Ghani Minhat,61,71,FEDERACION MALAYA/ MALASIA,1,Mejor Jugador,0.8591549295774648,1,Mejor Jugador
+17,25,Carlos Ruiz Gutiérrez,68,133,GUATEMALA,1,Mejor Jugador,0.5112781954887218,1,Mejor Jugador
+18,40,Carlos Pavón,57,101,HONDURAS,1,Mejor Jugador,0.5643564356435643,1,Mejor Jugador
+19,11,Sándor Kocsis,75,68,HUNGRIA,1,Mejor Jugador,1.1029411764705883,1,Mejor Jugador
+19,36,Imre Schlosser,59,68,HUNGRIA,2,"",0.8676470588235294,2,""
+2,23,Gerd Müller,68,62,ALEMANIA FEDERAL,1,Mejor Jugador,1.096774193548387,1,Mejor Jugador
+20,4,Ferenc Puskás,84,89,HUNGRIA/ ESPAÑA,1,Mejor Jugador,0.9438202247191011,1,Mejor Jugador
+21,6,Sunil Chhetri,80,125,INDIA,1,Mejor Jugador,0.64,1,Mejor Jugador
+22,20,Abdul Kadir,70,111,INDONESIA,1,Mejor Jugador,0.6306306306306306,1,Mejor Jugador
+22,48,Iswadi Idris,55,97,INDONESIA,2,"",0.5670103092783505,2,""
+23,9,Hussein Saeed,78,137,IRAK,1,Mejor Jugador,0.5693430656934306,1,Mejor Jugador
+23,33,Ahmed Radhi,62,121,IRAK,2,"",0.512396694214876,2,""
+23,42,Younis Mahmoud,57,148,IRAK,3,"",0.38513513513513514,3,""
+24,2,Ali Daei,109,148,IRAN,1,Mejor Jugador,0.7364864864864865,1,Mejor Jugador
+25,26,Robbie Keane,68,146,IRLANDA,1,Mejor Jugador,0.4657534246575342,1,Mejor Jugador
+26,12,Kunishige Kamamoto,75,76,JAPON,1,Mejor Jugador,0.9868421052631579,1,Mejor Jugador
+26,46,Kazuyoshi Miura,55,89,JAPON,2,"",0.6179775280898876,2,""
+27,30,Jasem Al-Huwaidi,63,83,KUWAIT,2,"",0.7590361445783133,1,Mejor Jugador
+27,13,Bashar Abdullah,75,134,KUWAIT,1,Mejor Jugador,0.5597014925373134,2,""
+28,3,Mokhtar Dahari,89,142,MALASIA,1,Mejor Jugador,0.6267605633802817,1,Mejor Jugador
+29,16,Kinnah Phiri,71,117,MALAWI,1,Mejor Jugador,0.6068376068376068,1,Mejor Jugador
+3,50,Joachim Streich,55,102,ALEMANIA ORIENTAL,1,Mejor Jugador,0.5392156862745098,1,Mejor Jugador
+30,39,Ali Ashfaq,57,89,MALDIVAS,1,Mejor Jugador,0.6404494382022472,1,Mejor Jugador
+31,14,Robert Lewandowski,74,128,POLONIA,1,Mejor Jugador,0.578125,1,Mejor Jugador
+32,1,Cristiano Ronaldo,115,184,PORTUGAL,1,Mejor Jugador,0.625,1,Mejor Jugador
+33,47,Jan Koller,55,91,REPUBLICA CHECA,1,Mejor Jugador,0.6043956043956044,1,Mejor Jugador
+34,49,Fandi Ahmad,55,101,SINGAPUR,1,Mejor Jugador,0.5445544554455446,1,Mejor Jugador
+35,32,Zlatan Ibrahimović,62,120,SUECIA,1,Mejor Jugador,0.5166666666666667,1,Mejor Jugador
+36,19,Piyapong Pue-on,70,100,TAILANDIA,2,"",0.7,1,Mejor Jugador
+36,17,Kiatisuk Senamuang,71,134,TAILANDIA,1,Mejor Jugador,0.5298507462686567,2,""
+37,21,Stern John,70,115,TRINIDAD Y TOBAGO,1,Mejor Jugador,0.6086956521739131,1,Mejor Jugador
+38,28,Luis Suárez,67,130,URUGUAY,1,Mejor Jugador,0.5153846153846153,1,Mejor Jugador
+39,8,Godfrey Chitalu,79,111,ZAMBIA,1,Mejor Jugador,0.7117117117117117,1,Mejor Jugador
+4,15,Majed Abdullah,72,117,ARABIA SAUDITA,1,Mejor Jugador,0.6153846153846154,1,Mejor Jugador
+5,5,Lionel Messi,81,158,ARGENTINA,1,Mejor Jugador,0.5126582278481012,1,Mejor Jugador
+6,24,Romelu Lukaku,68,101,BELGICA,1,Mejor Jugador,0.6732673267326733,1,Mejor Jugador
+7,35,Edin Džeko,60,118,BOSNIA Y HERZEGOVINA,1,Mejor Jugador,0.5084745762711864,1,Mejor Jugador
+8,10,Pelé,77,92,BRASIL,1,Mejor Jugador,0.8369565217391305,1,Mejor Jugador
+8,45,Romário,55,70,BRASIL,4,"",0.7857142857142857,2,""
+8,31,Ronaldo Nazario,62,98,BRASIL,3,"",0.6326530612244898,3,""
+8,22,Neymar,70,116,BRASIL,2,"",0.603448275862069,4,""
+9,44,Samuel Eto'o,56,118,CAMERUN,1,Mejor Jugador,0.4745762711864407,1,Mejor Jugador
